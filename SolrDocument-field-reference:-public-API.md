@@ -18,13 +18,16 @@ Master list of all publicly-accessible Solr fields for BPL Digital Repository it
 | destination_site_ssim | Array | String | true | TK |
 | digital_origin_ssi | String | String | true | TK |
 | edition_name_tsi | String | String | true | TK |
+| edition_number_tsi | String | String | true | TK |
 | exemplary_image_key_base_ss | String | String |  | TK |
 | exemplary_image_ssi | String | String | true | TK |
 | extent_tsi | String | String | true | TK |
 | filenames_ssim | Array | String | true | TK |
 | flagged_content_ssi | String | String | true | TK |
+| frequency_tsi | String | String | true | TK |
 | genre_basic_ssim | Array | String | true | TK |
 | genre_specific_ssim | Array | String | true | TK |
+| georeferenced_bsi | Boolean | Boolean | true | TK |
 | harvesting_status_bsi | Boolean | Boolean | true | TK |
 | has_searchable_pages_bsi | Boolean | Boolean | true | TK |
 | hosting_status_ssi | String | String | true | TK |
@@ -52,8 +55,10 @@ Master list of all publicly-accessible Solr fields for BPL Digital Repository it
 | institution_ark_id_ssi | String | String | true | TK |
 | institution_name_ssi | String | String | true | TK |
 | issuance_tsi | String | String | true | TK |
+| issue_number_tsi | String | String | true | TK |
 | lang_term_ssim | Array | String | true | TK |
 | license_ss | String | String |  | TK |
+| license_uri_ss | String | String (URL) |  | TK |
 | name_facet_ssim | Array | String | true | TK |
 | name_role_tsim | Array | String | true | TK |
 | name_tsim | Array | String | true | TK |
@@ -75,6 +80,7 @@ Master list of all publicly-accessible Solr fields for BPL Digital Repository it
 | note_resp_tsim | Array | String | true | TK |
 | note_tsim | Array | String | true | TK |
 | note_venue_tsim | Array | String | true | TK |
+| oai_header_id_ss | String | String |  | TK |
 | physical_location_ssim | Array | String | true | TK |
 | processing_state_ssi | String | String | true | TK |
 | projection_tsi | String | String | true | TK |
@@ -99,7 +105,8 @@ Master list of all publicly-accessible Solr fields for BPL Digital Repository it
 | scale_tsim | Array | String | true | TK |
 | shelf_locator_tsi | String | String | true | TK |
 | sub_location_tsi | String | String | true | TK |
-| subject_coordinates_geospatial | Array | String (Coordinates: lat,lon) | true | TK |
+| subject_bbox_geospatial | Array | String (Coordinates: "minX minY maxX maxY") | true | TK |
+| subject_coordinates_geospatial | Array | String (Coordinates: "lat,lon") | true | TK |
 | subject_date_end_dtsi | String | String | true | TK |
 | subject_date_start_dtsi | String | String | true | TK |
 | subject_date_tsim | Array | String | true | TK |
@@ -119,6 +126,7 @@ Master list of all publicly-accessible Solr fields for BPL Digital Repository it
 | timestamp | String | String (datetime) |  | TK |
 | title_info_alternative_label_ssm | Array | String |  | TK |
 | title_info_alternative_tsim | Array | String | true | TK |
+| title_info_other_subtitle_tsim | Array | String | true | TK |
 | title_info_partnum_tsi | String | String | true | TK |
 | title_info_primary_subtitle_tsi | String | String | true | TK |
 | title_info_primary_trans_tsim | Array | String | true | TK |
@@ -127,3 +135,4 @@ Master list of all publicly-accessible Solr fields for BPL Digital Repository it
 | title_info_uniform_ssim | Array | String | true | TK |
 | title_info_uniform_tsim | Array | String | true | TK |
 | type_of_resource_ssim | Array | String | true | TK |
+| volume_tsi | String | String | true | TK |
